@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "name": "Молоко",
+    "quantity": 2,
+    "completed": false
+  },
+  {
+    "id": "2",
+    "name": "Хлеб",
+    "quantity": 1,
+    "completed": true
+  },
+  {
+    "id": "3",
+    "name": "Яблоки",
+    "quantity": 5,
+    "completed": false
+  }
+]

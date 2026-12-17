@@ -1,0 +1,7 @@
+{
+  "name": "practice-8-grpc-shopping",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "server": "node server.js", "client": "node client.js", "test": "node --test tests/grpc.test.js" },
+  "dependencies": { "@grpc/grpc-js": "1.14.7", "@grpc/proto-loader": "0.8.1", "express": "5.3.0" }
+}

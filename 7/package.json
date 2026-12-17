@@ -1,0 +1,7 @@
+{
+  "name": "practice-7-graphql-library",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "node server.js", "test": "node --test tests/api.test.js" },
+  "dependencies": { "express": "5.3.0", "graphql": "17.1.0", "graphql-http": "1.23.1" }
+}
